@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source": "Yahoo Finance delayed daily chart (query2). Not a live pit.",
   "thesis": "A carton is farm + \u539f\u7269\u6599 + miles + FX + the buyer. Almost no fresh item has a futures pit. Listed names are the cost stack around the carton \u2014 fertilizer, diesel, greenhouse gas, truck, boat, box, peso / CAD, and the grocers who set programs. They are not AMS FOB and they are not your invoice.",
   "disclaimer": "Yahoo delayed quotes (~15 minutes), not advice, not a cleared produce trade. HO=F is heating oil / ULSD, the diesel proxy \u2014 not a farm print. OJ=F is frozen concentrated orange juice. Iceberg and berries still do not have a ticker.",
@@ -496,14 +496,14 @@
         "Apples",
         "Lemons"
       ],
-      "price": 13.94,
-      "chg": 0.1823,
-      "chgPct": 1.31,
-      "prevClose": 13.76,
+      "price": 13.96,
+      "chg": 0.02,
+      "chgPct": 0.14,
+      "prevClose": 13.9401,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 1.68,
-      "ret3m": 6.98
+      "asof": "2026-12-18",
+      "ret1m": 7.63,
+      "ret3m": 7.38
     },
     {
       "symbol": "DMC",
@@ -518,14 +518,14 @@
         "Mangoes",
         "Melons"
       ],
-      "price": 25.55,
-      "chg": 0.7409,
-      "chgPct": 2.9,
-      "prevClose": 24.8299,
+      "price": 25.15,
+      "chg": -0.3938,
+      "chgPct": -1.57,
+      "prevClose": 25.5501,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -3.18,
-      "ret3m": -15.9
+      "asof": "2026-12-18",
+      "ret1m": -1.37,
+      "ret3m": -19.03
     },
     {
       "symbol": "AVO",
@@ -537,14 +537,14 @@
       "crops": [
         "Avocados"
       ],
-      "price": 11.35,
-      "chg": 0.3932,
-      "chgPct": 3.46,
-      "prevClose": 10.97,
+      "price": 11.65,
+      "chg": 0.3079,
+      "chgPct": 2.64,
+      "prevClose": 11.35,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -0.87,
-      "ret3m": -12.02
+      "asof": "2026-12-18",
+      "ret1m": 2.37,
+      "ret3m": -8.98
     },
     {
       "symbol": "LMNR",
@@ -559,14 +559,14 @@
         "Oranges",
         "Avocados"
       ],
-      "price": 9.4,
-      "chg": 0.2044,
-      "chgPct": 2.17,
-      "prevClose": 9.2,
+      "price": 9.36,
+      "chg": -0.0399,
+      "chgPct": -0.43,
+      "prevClose": 9.4,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -5.62,
-      "ret3m": -26.16
+      "asof": "2026-12-18",
+      "ret1m": -9.65,
+      "ret3m": -25.71
     },
     {
       "symbol": "ALCO",
@@ -578,14 +578,14 @@
       "crops": [
         "Oranges"
       ],
-      "price": 34.67,
-      "chg": -0.06,
-      "chgPct": -0.17,
-      "prevClose": 34.7301,
+      "price": 34.79,
+      "chg": 0.1204,
+      "chgPct": 0.35,
+      "prevClose": 34.67,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -8.16,
-      "ret3m": -8.16
+      "asof": "2026-12-18",
+      "ret1m": -6.18,
+      "ret3m": -6.18
     },
     {
       "symbol": "VFF",
@@ -599,14 +599,14 @@
         "Cucumbers",
         "Peppers"
       ],
-      "price": 2.36,
-      "chg": 0.1264,
-      "chgPct": 5.36,
-      "prevClose": 2.24,
+      "price": 2.19,
+      "chg": -0.1577,
+      "chgPct": -7.2,
+      "prevClose": 2.36,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 3.06,
-      "ret3m": -16.9
+      "asof": "2026-12-18",
+      "ret1m": 0.92,
+      "ret3m": -23.96
     },
     {
       "symbol": "LW",
@@ -618,14 +618,14 @@
       "crops": [
         "Potatoes"
       ],
-      "price": 50.73,
-      "chg": -0.3967,
-      "chgPct": -0.78,
-      "prevClose": 51.1298,
+      "price": 51.25,
+      "chg": 0.5253,
+      "chgPct": 1.02,
+      "prevClose": 50.73,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -2.91,
-      "ret3m": -2.91
+      "asof": "2026-12-18",
+      "ret1m": -2.4,
+      "ret3m": -2.4
     },
     {
       "symbol": "NTR",
@@ -642,14 +642,14 @@
         "Onions",
         "Carrots"
       ],
-      "price": 64.6,
-      "chg": 0.9438,
-      "chgPct": 1.46,
-      "prevClose": 63.6698,
+      "price": 65.89,
+      "chg": 1.3158,
+      "chgPct": 2.0,
+      "prevClose": 64.5999,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -6.67,
-      "ret3m": -16.2
+      "asof": "2026-12-18",
+      "ret1m": -0.05,
+      "ret3m": -11.6
     },
     {
       "symbol": "MOS",
@@ -663,14 +663,14 @@
         "Sweet Corn",
         "Lettuce"
       ],
-      "price": 20.62,
-      "chg": -0.2567,
-      "chgPct": -1.25,
-      "prevClose": 20.88,
+      "price": 21.41,
+      "chg": 0.8202,
+      "chgPct": 3.83,
+      "prevClose": 20.62,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 3.46,
-      "ret3m": 3.46
+      "asof": "2026-12-18",
+      "ret1m": 7.86,
+      "ret3m": 7.86
     },
     {
       "symbol": "CF",
@@ -685,14 +685,14 @@
         "Sweet Corn",
         "Celery"
       ],
-      "price": 107.07,
-      "chg": 1.6756,
-      "chgPct": 1.56,
-      "prevClose": 105.4202,
+      "price": 108.95,
+      "chg": 1.9132,
+      "chgPct": 1.76,
+      "prevClose": 107.0699,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -5.83,
-      "ret3m": -5.83
+      "asof": "2026-12-18",
+      "ret1m": -5.88,
+      "ret3m": -5.88
     },
     {
       "symbol": "DE",
@@ -707,14 +707,14 @@
         "Onions",
         "Apples"
       ],
-      "price": 613.52,
-      "chg": 9.6568,
-      "chgPct": 1.57,
-      "prevClose": 604.0128,
+      "price": 622.73,
+      "chg": 9.3472,
+      "chgPct": 1.5,
+      "prevClose": 613.521,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -4.84,
-      "ret3m": -4.84
+      "asof": "2026-12-18",
+      "ret1m": -0.35,
+      "ret3m": -0.35
     },
     {
       "symbol": "CTVA",
@@ -729,14 +729,14 @@
         "Broccoli",
         "Beans"
       ],
-      "price": 7.91,
-      "chg": 0.3444,
-      "chgPct": 4.35,
-      "prevClose": 7.58,
+      "price": 7.73,
+      "chg": -0.1759,
+      "chgPct": -2.28,
+      "prevClose": 7.91,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -5.38,
-      "ret3m": -5.38
+      "asof": "2026-12-18",
+      "ret1m": -4.8,
+      "ret3m": -4.8
     },
     {
       "symbol": "COLD",
@@ -753,14 +753,14 @@
         "Kiwi Fruit",
         "Carrots"
       ],
-      "price": 14.84,
-      "chg": -0.0598,
-      "chgPct": -0.4,
-      "prevClose": 14.9,
+      "price": 15.15,
+      "chg": 0.3165,
+      "chgPct": 2.09,
+      "prevClose": 14.84,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -8.68,
-      "ret3m": 2.98
+      "asof": "2026-12-18",
+      "ret1m": -8.62,
+      "ret3m": 2.85
     },
     {
       "symbol": "KNX",
@@ -778,13 +778,13 @@
         "Celery"
       ],
       "price": 58.51,
-      "chg": 1.6131,
-      "chgPct": 2.76,
-      "prevClose": 56.9402,
+      "chg": 0.0,
+      "chgPct": 0.0,
+      "prevClose": 58.51,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -6.08,
-      "ret3m": -12.25
+      "asof": "2026-12-18",
+      "ret1m": -6.71,
+      "ret3m": -12.17
     },
     {
       "symbol": "ZIM",
@@ -801,14 +801,14 @@
         "Kiwi Fruit",
         "Bananas"
       ],
-      "price": 32.65,
-      "chg": -0.1195,
-      "chgPct": -0.37,
-      "prevClose": 32.7699,
+      "price": 32.84,
+      "chg": 0.1911,
+      "chgPct": 0.58,
+      "prevClose": 32.65,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 9.97,
-      "ret3m": 8.47
+      "asof": "2026-12-18",
+      "ret1m": 9.76,
+      "ret3m": 7.81
     },
     {
       "symbol": "AMCR",
@@ -823,14 +823,14 @@
         "Raspberries",
         "Lettuce"
       ],
-      "price": 40.48,
-      "chg": 0.3939,
-      "chgPct": 0.97,
-      "prevClose": 40.0899,
+      "price": 40.55,
+      "chg": 0.0702,
+      "chgPct": 0.17,
+      "prevClose": 40.48,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -7.37,
-      "ret3m": -7.37
+      "asof": "2026-12-18",
+      "ret1m": -4.5,
+      "ret3m": -4.5
     },
     {
       "symbol": "IP",
@@ -845,14 +845,14 @@
         "Oranges",
         "Pears"
       ],
-      "price": 29.35,
-      "chg": 0.1914,
-      "chgPct": 0.65,
-      "prevClose": 29.1599,
+      "price": 29.15,
+      "chg": -0.1985,
+      "chgPct": -0.68,
+      "prevClose": 29.3499,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -9.75,
-      "ret3m": -9.75
+      "asof": "2026-12-18",
+      "ret1m": -6.3,
+      "ret3m": -6.3
     },
     {
       "symbol": "KR",
@@ -869,14 +869,14 @@
         "Avocados",
         "Bananas"
       ],
-      "price": 67.38,
-      "chg": 0.0303,
-      "chgPct": 0.04,
-      "prevClose": 67.3497,
+      "price": 68.76,
+      "chg": 1.4082,
+      "chgPct": 2.05,
+      "prevClose": 67.3801,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -4.94,
-      "ret3m": 12.3
+      "asof": "2026-12-18",
+      "ret1m": -0.42,
+      "ret3m": 15.2
     },
     {
       "symbol": "COST",
@@ -892,14 +892,14 @@
         "Blueberries",
         "Oranges"
       ],
-      "price": 1019.7,
-      "chg": 6.2304,
-      "chgPct": 0.61,
-      "prevClose": 1013.5075,
+      "price": 1041.02,
+      "chg": 21.7677,
+      "chgPct": 2.09,
+      "prevClose": 1019.6981,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -7.01,
-      "ret3m": -7.01
+      "asof": "2026-12-18",
+      "ret1m": -4.83,
+      "ret3m": -4.83
     },
     {
       "symbol": "WMT",
@@ -915,14 +915,14 @@
         "Potatoes",
         "Onions"
       ],
-      "price": 120.12,
-      "chg": 0.6943,
-      "chgPct": 0.58,
-      "prevClose": 119.4297,
+      "price": 121.78,
+      "chg": 1.683,
+      "chgPct": 1.38,
+      "prevClose": 120.1199,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -5.68,
-      "ret3m": -5.68
+      "asof": "2026-12-18",
+      "ret1m": -3.38,
+      "ret3m": -3.38
     },
     {
       "symbol": "SYY",
@@ -939,14 +939,14 @@
         "Mushrooms",
         "Celery"
       ],
-      "price": 75.84,
-      "chg": 0.1706,
-      "chgPct": 0.23,
-      "prevClose": 75.6697,
+      "price": 78.66,
+      "chg": 2.9246,
+      "chgPct": 3.72,
+      "prevClose": 75.8403,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -2.76,
-      "ret3m": -4.06
+      "asof": "2026-12-18",
+      "ret1m": 0.95,
+      "ret3m": 0.29
     },
     {
       "symbol": "USFD",
@@ -960,14 +960,14 @@
         "Tomatoes",
         "Potatoes"
       ],
-      "price": 108.27,
-      "chg": -0.6366,
-      "chgPct": -0.59,
-      "prevClose": 108.9104,
+      "price": 110.25,
+      "chg": 2.0165,
+      "chgPct": 1.83,
+      "prevClose": 108.2697,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 0.27,
-      "ret3m": 0.27
+      "asof": "2026-12-18",
+      "ret1m": 3.21,
+      "ret3m": 3.21
     },
     {
       "symbol": "PFGC",
@@ -981,14 +981,14 @@
         "Tomatoes",
         "Potatoes"
       ],
-      "price": 111.01,
-      "chg": 0.6239,
-      "chgPct": 0.56,
-      "prevClose": 110.3896,
+      "price": 111.59,
+      "chg": 0.5825,
+      "chgPct": 0.52,
+      "prevClose": 111.0105,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 1.62,
-      "ret3m": 1.62
+      "asof": "2026-12-18",
+      "ret1m": 3.68,
+      "ret3m": 3.68
     },
     {
       "symbol": "OJ=F",
@@ -1000,14 +1000,14 @@
       "crops": [
         "Oranges"
       ],
-      "price": 119.45,
-      "chg": 0.1003,
-      "chgPct": 0.08,
-      "prevClose": 119.3497,
+      "price": 128.95,
+      "chg": 10.3727,
+      "chgPct": 8.04,
+      "prevClose": 119.3495,
       "currency": "USX",
-      "asof": "2026-12-17",
-      "ret1m": -11.52,
-      "ret3m": -15.22
+      "asof": "2026-12-18",
+      "ret1m": -0.46,
+      "ret3m": -13.22
     },
     {
       "symbol": "DBA",
@@ -1017,14 +1017,14 @@
       "what": "Grains, sugar, cattle, cocoa. Almost no fresh produce weight.",
       "means": "DBA ripping is feed and freight weather around produce \u2014 not iceberg.",
       "crops": [],
-      "price": 26.05,
-      "chg": 0.2727,
-      "chgPct": 1.05,
-      "prevClose": 25.7801,
+      "price": 26.24,
+      "chg": 0.1913,
+      "chgPct": 0.73,
+      "prevClose": 26.0501,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 0.12,
-      "ret3m": 0.12
+      "asof": "2026-12-18",
+      "ret1m": 0.11,
+      "ret3m": 0.11
     },
     {
       "symbol": "MOO",
@@ -1034,14 +1034,14 @@
       "what": "Deere, fertilizer, processors. Listed ag businesses, not cartons.",
       "means": "MOO is the input-and-iron complex. Pair with NTR / DE, not AMS FOB.",
       "crops": [],
-      "price": 77.43,
-      "chg": 0.7882,
-      "chgPct": 1.02,
-      "prevClose": 76.6497,
+      "price": 77.87,
+      "chg": 0.4423,
+      "chgPct": 0.57,
+      "prevClose": 77.4302,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -4.42,
-      "ret3m": -4.42
+      "asof": "2026-12-18",
+      "ret1m": -2.12,
+      "ret3m": -2.12
     },
     {
       "symbol": "USDCAD=X",
@@ -1056,14 +1056,14 @@
         "Strawberries",
         "Grapes (Table)"
       ],
-      "price": 1.4434,
-      "chg": -0.0001,
-      "chgPct": -0.01,
-      "prevClose": 1.4435,
+      "price": 1.4422,
+      "chg": -0.0014,
+      "chgPct": -0.1,
+      "prevClose": 1.4436,
       "currency": "CAD",
-      "asof": "2026-12-18",
-      "ret1m": 0.72,
-      "ret3m": 2.86
+      "asof": "2026-12-19",
+      "ret1m": 0.54,
+      "ret3m": 2.53
     },
     {
       "symbol": "USDMXN=X",
@@ -1080,14 +1080,14 @@
         "Asparagus",
         "Peppers"
       ],
-      "price": 19.908,
-      "chg": 0.01,
-      "chgPct": 0.05,
+      "price": 20.108,
+      "chg": 0.2122,
+      "chgPct": 1.06,
       "prevClose": 19.898,
       "currency": "MXN",
-      "asof": "2026-12-18",
-      "ret1m": 5.61,
-      "ret3m": 15.64
+      "asof": "2026-12-19",
+      "ret1m": 5.33,
+      "ret3m": 16.33
     },
     {
       "symbol": "HO=F",
@@ -1105,14 +1105,14 @@
         "Celery",
         "Bananas"
       ],
-      "price": 3.3422,
-      "chg": -0.0049,
-      "chgPct": -0.15,
+      "price": 3.3539,
+      "chg": 0.0068,
+      "chgPct": 0.2,
       "prevClose": 3.3471,
       "currency": "USD",
       "asof": "2026-12-18",
-      "ret1m": -17.43,
-      "ret3m": -33.92
+      "ret1m": -15.57,
+      "ret3m": -31.41
     },
     {
       "symbol": "NG=F",
@@ -1126,14 +1126,14 @@
         "Cucumbers",
         "Peppers"
       ],
-      "price": 3.637,
-      "chg": 0.0303,
-      "chgPct": 0.83,
+      "price": 3.571,
+      "chg": -0.0356,
+      "chgPct": -1.0,
       "prevClose": 3.607,
       "currency": "USD",
       "asof": "2026-12-18",
-      "ret1m": 13.37,
-      "ret3m": 24.9
+      "ret1m": 5.9,
+      "ret3m": 25.92
     },
     {
       "symbol": "CL=F",
@@ -1147,14 +1147,14 @@
         "Lettuce",
         "Blueberries"
       ],
-      "price": 80.58,
-      "chg": -0.3288,
-      "chgPct": -0.41,
-      "prevClose": 80.9101,
+      "price": 81.05,
+      "chg": 0.1402,
+      "chgPct": 0.17,
+      "prevClose": 80.91,
       "currency": "USD",
       "asof": "2026-12-18",
-      "ret1m": -6.31,
-      "ret3m": -6.31
+      "ret1m": -2.65,
+      "ret3m": -2.65
     },
     {
       "symbol": "UAN",
@@ -1169,14 +1169,14 @@
         "Celery",
         "Sweet Corn"
       ],
-      "price": 91.53,
-      "chg": 0.0705,
-      "chgPct": 0.08,
-      "prevClose": 91.4596,
+      "price": 92.7,
+      "chg": 1.1847,
+      "chgPct": 1.28,
+      "prevClose": 91.5302,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -10.85,
-      "ret3m": -31.65
+      "asof": "2026-12-18",
+      "ret1m": -2.96,
+      "ret3m": -28.2
     },
     {
       "symbol": "ICL",
@@ -1190,14 +1190,14 @@
         "Lettuce",
         "Onions"
       ],
-      "price": 4.51,
-      "chg": 0.0711,
-      "chgPct": 1.58,
-      "prevClose": 4.44,
+      "price": 4.5,
+      "chg": -0.01,
+      "chgPct": -0.22,
+      "prevClose": 4.51,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": 7.64,
-      "ret3m": 7.64
+      "asof": "2026-12-18",
+      "ret1m": 8.7,
+      "ret3m": 8.7
     },
     {
       "symbol": "PKG",
@@ -1212,14 +1212,14 @@
         "Oranges",
         "Pears"
       ],
-      "price": 230.88,
-      "chg": -1.4799,
-      "chgPct": -0.64,
-      "prevClose": 232.3695,
+      "price": 228.61,
+      "chg": -2.2472,
+      "chgPct": -0.98,
+      "prevClose": 230.8795,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -4.99,
-      "ret3m": -4.99
+      "asof": "2026-12-18",
+      "ret1m": -3.52,
+      "ret3m": -3.52
     },
     {
       "symbol": "UNP",
@@ -1234,14 +1234,14 @@
         "Apples",
         "Oranges"
       ],
-      "price": 278.78,
-      "chg": 3.0638,
-      "chgPct": 1.1,
-      "prevClose": 275.7495,
+      "price": 281.92,
+      "chg": 3.1744,
+      "chgPct": 1.13,
+      "prevClose": 278.7809,
       "currency": "USD",
-      "asof": "2026-12-17",
-      "ret1m": -7.35,
-      "ret3m": -7.35
+      "asof": "2026-12-18",
+      "ret1m": -3.0,
+      "ret3m": -3.0
     },
     {
       "symbol": "USDCLP=X",
@@ -1256,14 +1256,14 @@
         "Blueberries",
         "Peaches"
       ],
-      "price": 1012.68,
-      "chg": 0.0,
-      "chgPct": 0.0,
-      "prevClose": 1012.68,
+      "price": 1009.05,
+      "chg": -3.6174,
+      "chgPct": -0.36,
+      "prevClose": 1012.6805,
       "currency": "CLP",
-      "asof": "2026-12-17",
-      "ret1m": 2.1,
-      "ret3m": 2.1
+      "asof": "2026-12-18",
+      "ret1m": 0.67,
+      "ret3m": 1.88
     },
     {
       "symbol": "NZDUSD=X",
@@ -1276,14 +1276,14 @@
         "Kiwi Fruit",
         "Apples"
       ],
-      "price": 0.5351,
-      "chg": 0.0003,
-      "chgPct": 0.05,
+      "price": 0.5349,
+      "chg": 0.0001,
+      "chgPct": 0.02,
       "prevClose": 0.5348,
       "currency": "USD",
-      "asof": "2026-12-18",
-      "ret1m": -2.51,
-      "ret3m": -2.67
+      "asof": "2026-12-19",
+      "ret1m": -2.41,
+      "ret3m": -2.71
     },
     {
       "symbol": "USDPEN=X",
@@ -1297,22 +1297,18 @@
         "Avocados",
         "Blueberries"
       ],
-      "price": 3.4675,
-      "chg": 0.0029,
-      "chgPct": 0.08,
+      "price": 3.4713,
+      "chg": 0.0067,
+      "chgPct": 0.19,
       "prevClose": 3.4646,
       "currency": "PEN",
-      "asof": "2026-12-18",
-      "ret1m": 4.83,
-      "ret3m": 1.6
+      "asof": "2026-12-19",
+      "ret1m": 0.73,
+      "ret3m": 1.71
     }
   ],
   "history": {
     "DOLE": [
-      {
-        "d": "2026-08-26",
-        "p": 13.63
-      },
       {
         "d": "2026-08-27",
         "p": 13.69
@@ -1628,13 +1624,13 @@
       {
         "d": "2026-12-17",
         "p": 13.94
+      },
+      {
+        "d": "2026-12-18",
+        "p": 13.96
       }
     ],
     "DMC": [
-      {
-        "d": "2026-08-26",
-        "p": 31.54
-      },
       {
         "d": "2026-08-27",
         "p": 31.39
@@ -1950,13 +1946,13 @@
       {
         "d": "2026-12-17",
         "p": 25.55
+      },
+      {
+        "d": "2026-12-18",
+        "p": 25.15
       }
     ],
     "AVO": [
-      {
-        "d": "2026-08-26",
-        "p": 12.95
-      },
       {
         "d": "2026-08-27",
         "p": 12.52
@@ -2272,13 +2268,13 @@
       {
         "d": "2026-12-17",
         "p": 11.35
+      },
+      {
+        "d": "2026-12-18",
+        "p": 11.65
       }
     ],
     "LMNR": [
-      {
-        "d": "2026-08-26",
-        "p": 13.5
-      },
       {
         "d": "2026-08-27",
         "p": 13.56
@@ -2594,13 +2590,13 @@
       {
         "d": "2026-12-17",
         "p": 9.4
+      },
+      {
+        "d": "2026-12-18",
+        "p": 9.36
       }
     ],
     "VFF": [
-      {
-        "d": "2026-08-26",
-        "p": 2.86
-      },
       {
         "d": "2026-08-27",
         "p": 2.86
@@ -2916,13 +2912,13 @@
       {
         "d": "2026-12-17",
         "p": 2.36
+      },
+      {
+        "d": "2026-12-18",
+        "p": 2.19
       }
     ],
     "NTR": [
-      {
-        "d": "2026-08-26",
-        "p": 73.61
-      },
       {
         "d": "2026-08-27",
         "p": 73.06
@@ -3238,13 +3234,13 @@
       {
         "d": "2026-12-17",
         "p": 64.6
+      },
+      {
+        "d": "2026-12-18",
+        "p": 65.89
       }
     ],
     "COLD": [
-      {
-        "d": "2026-08-26",
-        "p": 15.27
-      },
       {
         "d": "2026-08-27",
         "p": 15.03
@@ -3560,13 +3556,13 @@
       {
         "d": "2026-12-17",
         "p": 14.84
+      },
+      {
+        "d": "2026-12-18",
+        "p": 15.15
       }
     ],
     "KNX": [
-      {
-        "d": "2026-08-26",
-        "p": 69.55
-      },
       {
         "d": "2026-08-27",
         "p": 68.9
@@ -3882,13 +3878,13 @@
       {
         "d": "2026-12-17",
         "p": 58.51
+      },
+      {
+        "d": "2026-12-18",
+        "p": 58.51
       }
     ],
     "ZIM": [
-      {
-        "d": "2026-08-26",
-        "p": 27.64
-      },
       {
         "d": "2026-08-27",
         "p": 27.92
@@ -4204,13 +4200,13 @@
       {
         "d": "2026-12-17",
         "p": 32.65
+      },
+      {
+        "d": "2026-12-18",
+        "p": 32.84
       }
     ],
     "KR": [
-      {
-        "d": "2026-08-26",
-        "p": 58.51
-      },
       {
         "d": "2026-08-27",
         "p": 56.93
@@ -4526,13 +4522,13 @@
       {
         "d": "2026-12-17",
         "p": 67.38
+      },
+      {
+        "d": "2026-12-18",
+        "p": 68.76
       }
     ],
     "SYY": [
-      {
-        "d": "2026-08-26",
-        "p": 83.27
-      },
       {
         "d": "2026-08-27",
         "p": 82.45
@@ -4848,13 +4844,13 @@
       {
         "d": "2026-12-17",
         "p": 75.84
+      },
+      {
+        "d": "2026-12-18",
+        "p": 78.66
       }
     ],
     "OJ=F": [
-      {
-        "d": "2026-08-26",
-        "p": 140.95
-      },
       {
         "d": "2026-08-27",
         "p": 137.35
@@ -5169,14 +5165,14 @@
       },
       {
         "d": "2026-12-17",
-        "p": 119.45
+        "p": 123.65
+      },
+      {
+        "d": "2026-12-18",
+        "p": 128.95
       }
     ],
     "USDCAD=X": [
-      {
-        "d": "2026-08-30",
-        "p": 1.3899
-      },
       {
         "d": "2026-08-31",
         "p": 1.3851
@@ -5491,14 +5487,14 @@
       },
       {
         "d": "2026-12-18",
-        "p": 1.4434
+        "p": 1.4438
+      },
+      {
+        "d": "2026-12-19",
+        "p": 1.4422
       }
     ],
     "USDMXN=X": [
-      {
-        "d": "2026-08-30",
-        "p": 17.0306
-      },
       {
         "d": "2026-08-31",
         "p": 16.9989
@@ -5813,14 +5809,14 @@
       },
       {
         "d": "2026-12-18",
-        "p": 19.908
+        "p": 19.9238
+      },
+      {
+        "d": "2026-12-19",
+        "p": 20.108
       }
     ],
     "HO=F": [
-      {
-        "d": "2026-08-26",
-        "p": 4.26
-      },
       {
         "d": "2026-08-27",
         "p": 4.2787
@@ -6134,15 +6130,15 @@
         "p": 3.2417
       },
       {
+        "d": "2026-12-17",
+        "p": 3.3443
+      },
+      {
         "d": "2026-12-18",
-        "p": 3.3422
+        "p": 3.3539
       }
     ],
     "NG=F": [
-      {
-        "d": "2026-08-26",
-        "p": 2.842
-      },
       {
         "d": "2026-08-27",
         "p": 2.907
@@ -6456,15 +6452,15 @@
         "p": 3.897
       },
       {
+        "d": "2026-12-17",
+        "p": 3.607
+      },
+      {
         "d": "2026-12-18",
-        "p": 3.637
+        "p": 3.571
       }
     ],
     "UAN": [
-      {
-        "d": "2026-08-26",
-        "p": 126.23
-      },
       {
         "d": "2026-08-27",
         "p": 126.28
@@ -6780,6 +6776,10 @@
       {
         "d": "2026-12-17",
         "p": 91.53
+      },
+      {
+        "d": "2026-12-18",
+        "p": 92.7
       }
     ]
   },
